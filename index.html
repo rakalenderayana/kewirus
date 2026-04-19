@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chococom by RakTheGank</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- COLOR PALETTE --- */
+        :root {
+            --dark-brown: #3B2318;
+            --orange: #E07A39;
+            --cream: #FFF4E6;
+        }
+
+        /* --- GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: var(--dark-brown);
+            line-height: 1.6;
+        }
+        h1, h2, h3, .bebas {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 2px;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-container img {
+            height: 50px;
+        }
+        .nav-links a {
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--orange);
+        }
+        .btn-beli {
+            background-color: var(--orange);
+            color: var(--cream);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.2rem;
+            transition: background 0.3s;
+        }
+        .btn-beli:hover {
+            background-color: #c46328;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            min-height: 80vh;
+        }
+        .hero-text {
+            flex: 1;
+            padding-right: 20px;
+        }
+        .hero-text h1 {
+            font-size: 4rem;
+            color: var(--orange);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+        .hero-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        /* --- ABOUT / BRAND STORY --- */
+        .about {
+            padding: 60px 5%;
+            text-align: center;
+            background-color: var(--cream);
+        }
+        .about h2 {
+            font-size: 3rem;
+            color: var(--orange);
+            margin-bottom: 20px;
+        }
+        .about p {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            font-size: 1.1rem;
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px 5%;
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            flex-wrap: wrap;
+        }
+        .feature-box {
+            text-align: center;
+            width: 200px;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--orange);
+            margin-bottom: 10px;
+        }
+        .feature-box h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* --- PRODUCT SHOWCASE --- */
+        .showcase {
+            padding: 60px 5%;
+            background-color: var(--cream);
+            text-align: center;
+        }
+        .showcase h2 {
+            font-size: 3rem;
+            color: var(--dark-brown);
+            margin-bottom: 40px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .gallery img {
+            width: 2000px;
+            height: 1500px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--cream);
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 5px solid var(--orange);
+        }
+        footer h3 {
+            font-size: 2rem;
+            color: var(--orange);
+            margin-bottom: 10px;
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-text {
+                padding-right: 0;
+            }
+            .hero-text h1 {
+                font-size: 3rem;
+            }
+            .nav-links {
+                display: none; /* Hide links on mobile for simplicity */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <img src="logo.png" alt="RakTheGank Logo" style="border-radius: 50%; background: #fff;">
+            <h2 style="margin: 0;">RAKTHEGANK</h2>
+        </div>
+       <div class="nav-links">
+            <a href="#about">Brand Story</a>
+            <a href="#product">Produk</a>
+            <a href="https://wa.me/6283821148292?text=Halo%20RakTheGank!%20Saya%20ingin%20order%20Chococom%20sekarang%20🍫" class="btn-beli" target="_blank">Order Sekarang</a>
+        </div>
+    </nav>
+
+   <section class="hero">
+        <div class="hero-text">
+            <h1>CHOCOCOM</h1>
+            <h2>TUGAS BOLEH NUMPUK, TAPI NGEMIL HARUS TETAP JALAN</h2>
+            <p><strong>"Sekali Coba, Pasti Chococom!"</strong><br>
+               Chococom bukan sekadar camilan, tapi "support system" saat otak lagi overheat karena tugas, praktikum, dan deadline.</p>
+            
+            <a href="https://wa.me/6283821148292?text=Halo%20RakTheGank!%20Boleh%20tanya-tanya%20tentang%20produk%20Chococom?%20😋" class="btn-beli" target="_blank">Beli Sekarang</a>
+        </div>
+        <div class="hero-image">
+            <img src="produk.png" alt="Kemasan Chococom">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>BRAND STORY</h2>
+        <p>CHOCO COM lahir dari ide sederhana tiga mahasiswa yang menghadapi rutinitas padat: tugas menumpuk, praktikum, dan deadline tanpa henti. Di tengah tekanan tersebut, mereka menyadari satu hal—setiap orang butuh “jeda kecil” untuk mengembalikan semangat.
+
+Berawal dari eksperimen sederhana di waktu luang, mereka mencoba mengolah camilan berbahan dasar singkong dengan sentuhan cokelat premium. Hasilnya adalah perpaduan rasa yang unik: renyah, manis, dan memberikan sensasi nyaman di setiap gigitan.
+
+Dari situlah CHOCO COM berkembang, bukan hanya sebagai produk makanan, tetapi sebagai “teman ngemil” yang menemani setiap momen—baik saat belajar, bekerja, maupun beristirahat.</p>
+        <p>Nama CHOCO COM sendiri merepresentasikan kombinasi antara chocolate dan comfort, yaitu kenyamanan sederhana yang bisa dirasakan kapan saja. Filosofi ini menjadi dasar dalam setiap proses pembuatan produk: menghadirkan kualitas, rasa, dan pengalaman yang konsisten.
+
+Dengan semangat kolaborasi dan inovasi, ketiga mahasiswa tersebut membangun CHOCO COM sebagai brand yang tidak hanya menjual camilan, tetapi juga menghadirkan energi baru di setiap momen kehidupan.</p>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <div class="feature-icon">🌿</div>
+            <h3>Bahan Pilihan Berkualitas</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">🍫</div>
+            <h3>Coklat Premium</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">✨</div>
+            <h3>Renyah & Nagih</h3>
+        </div>
+        <div class="feature-box">
+            <div class="feature-icon">😊</div>
+            <h3>Teman Setia Disegala Momen</h3>
+        </div>
+    </section>
+
+    <section id="product" class="showcase">
+        <h2></h2>
+        <div class="gallery">
+            <img src="brief.png" alt="Chococom Crispy">
+        </div>
+    </section>
+
+    <footer>
+        <h3>RAKTHEGANK</h3>
+        <p>Diproduksi oleh: (RakTheGank)</p>
+        <p>&copy; 2026 RakTheGank - Chococom. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
